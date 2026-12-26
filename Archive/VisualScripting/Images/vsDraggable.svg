@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-218 -929 3093 1492" width="1600" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-218" y="-929" width="3093" height="1492" fill="#22252b"/>
+<text x="-198" y="-895" fill="#e8eaee" font-size="22" font-weight="600">vsDraggable</text>
+<rect x="598" y="18" width="712" height="475" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="604" y="10" fill="#b9c2d0" font-size="16">onMouseDrag</text>
+<rect x="600" y="-457" width="677" height="465" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="606" y="-465" fill="#b9c2d0" font-size="16">onMouseDown</text>
+<rect x="-115" y="-251" width="711" height="411" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-109" y="-259" fill="#b9c2d0" font-size="16">Aux</text>
+<rect x="-178" y="-527" width="1520" height="1050" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-172" y="-535" fill="#b9c2d0" font-size="16">Draggable Objects</text>
+<rect x="2057" y="-489" width="778" height="405" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="2063" y="-497" fill="#b9c2d0" font-size="16">Timer For Physical Enable After Clicking</text>
+<rect x="259" y="-833" width="689" height="297" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="265" y="-841" fill="#b9c2d0" font-size="16">Debug reset pos</text>
+<path d="M2351 -296C2403 -296 2403 -318 2455 -318" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M329 -86C359 -86 327 22 357 22" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M784 114C969 114 969 239 1153 239" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M2351 -276C2406 -276 2406 -174 2460 -174" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M44 -98C88 -98 88 -86 133 -86" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M492 -680C559 -680 559 -681 625 -681" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M869 -333C955 -333 955 -203 1040 -203" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1302 -203C1413 -203 1413 -339 1525 -339" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M819 -220C849 -220 849 -149 879 -149" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M879 -54C909 -54 849 -129 879 -129" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M924 396C955 396 955 291 986 291" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M73 123C103 123 103 -46 133 -46" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M912 270C949 270 949 311 986 311" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M329 -66C359 -66 327 62 357 62" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M39 20C86 20 86 -66 133 -66" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1055 -149C1085 -149 1010 -163 1040 -163" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1096 291C1126 291 1123 279 1153 279" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="624" y="-108" width="255" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M624 -70V-103q0-5 5-5H874q5 0 5 5V-70Z" fill="#1f7a8c"/><text x="634" y="-91" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="634" y="-77" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="634" y="-50" fill="#cfd5df">name: getMouseWorldPosition</text>
+<text x="869" y="-50" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="879" y="-203" width="176" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M879 -165V-198q0-5 5-5H1050q5 0 5 5V-165Z" fill="#704a5e"/><text x="889" y="-186" fill="#fff" font-size="13" font-weight="600">Subtract</text><text x="889" y="-172" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="889" y="-145" fill="#cfd5df">minuend</text>
+<text x="889" y="-125" fill="#cfd5df">subtrahend</text>
+<text x="1045" y="-145" fill="#cfd5df" text-anchor="end">difference</text>
+<rect x="357" y="-32" width="222" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M357 6V-27q0-5 5-5H574q5 0 5 5V6Z" fill="#1f7a8c"/><text x="367" y="-15" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="367" y="-1" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="367" y="26" fill="#cfd5df">assign</text>
+<text x="367" y="46" fill="#cfd5df">name: getMouseWorldPosition</text>
+<text x="367" y="66" fill="#cfd5df">input</text>
+<rect x="1040" y="-257" width="262" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M1040 -219V-252q0-5 5-5H1297q5 0 5 5V-219Z" fill="#1f7a8c"/><text x="1050" y="-240" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="1050" y="-226" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="1050" y="-199" fill="#cfd5df">assign</text>
+<text x="1050" y="-179" fill="#cfd5df">name: mousePositionOffset</text>
+<text x="1050" y="-159" fill="#cfd5df">input</text>
+<text x="1292" y="-199" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="670" y="216" width="242" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M670 254V221q0-5 5-5H907q5 0 5 5V254Z" fill="#1f7a8c"/><text x="680" y="233" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="680" y="247" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="680" y="274" fill="#cfd5df">name: mousePositionOffset</text>
+<text x="902" y="274" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-66" y="-152" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-66 -114V-147q0-5 5-5H39q5 0 5 5V-114Z" fill="#3f7d4f"/><text x="-56" y="-135" fill="#fff" font-size="13" font-weight="600">Update</text><text x="-56" y="-121" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="34" y="-94" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="1153" y="185" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M1153 223V190q0-5 5-5H1271q5 0 5 5V223Z" fill="#5b5470"/><text x="1163" y="202" fill="#fff" font-size="13" font-weight="600">Set Position</text><text x="1163" y="216" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="1163" y="243" fill="#cfd5df">assign</text>
+<text x="1163" y="263" fill="#cfd5df">target: This</text>
+<text x="1163" y="283" fill="#cfd5df">input</text>
+<rect x="-71" y="-34" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-71 4V-29q0-5 5-5H34q5 0 5 5V4Z" fill="#5b5470"/><text x="-61" y="-17" fill="#fff" font-size="13" font-weight="600">Get Main</text><text x="-61" y="-3" fill="#fff" fill-opacity=".7" font-size="11">Camera</text>
+<text x="29" y="24" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="986" y="237" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M986 275V242q0-5 5-5H1091q5 0 5 5V275Z" fill="#704a5e"/><text x="996" y="254" fill="#fff" font-size="13" font-weight="600">Sum</text><text x="996" y="268" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="996" y="295" fill="#cfd5df">1</text>
+<text x="996" y="315" fill="#cfd5df">0</text>
+<text x="1086" y="295" fill="#cfd5df" text-anchor="end">sum</text>
+<rect x="615" y="60" width="169" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M615 98V65q0-5 5-5H779q5 0 5 5V98Z" fill="#3f7d4f"/><text x="625" y="77" fill="#fff" font-size="13" font-weight="600">On Mouse Drag</text><text x="625" y="91" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="625" y="118" fill="#cfd5df">target: This</text>
+<text x="774" y="118" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="1525" y="-393" width="156" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M1525 -355V-388q0-5 5-5H1676q5 0 5 5V-355Z" fill="#5b5470"/><text x="1535" y="-376" fill="#fff" font-size="13" font-weight="600">Play One Shot</text><text x="1535" y="-362" fill="#fff" fill-opacity=".7" font-size="11">Audio Source</text>
+<text x="1535" y="-335" fill="#cfd5df">enter</text>
+<text x="1535" y="-315" fill="#cfd5df">target: This</text>
+<text x="1535" y="-295" fill="#cfd5df">clip: (asset)</text>
+<text x="1535" y="-275" fill="#cfd5df">volume Scale: 0.5</text>
+<rect x="625" y="-735" width="196" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M625 -697V-730q0-5 5-5H816q5 0 5 5V-697Z" fill="#5b5470"/><text x="635" y="-718" fill="#fff" font-size="13" font-weight="600">Set Position</text><text x="635" y="-704" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="635" y="-677" fill="#cfd5df">assign</text>
+<text x="635" y="-657" fill="#cfd5df">target: This</text>
+<text x="635" y="-637" fill="#cfd5df">input: (6.52, -1.05, 0)</text>
+<rect x="663" y="-274" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M663 -236V-269q0-5 5-5H814q5 0 5 5V-236Z" fill="#5b5470"/><text x="673" y="-257" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="673" y="-243" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="673" y="-216" fill="#cfd5df">target: This</text>
+<text x="809" y="-216" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="2116" y="-350" width="235" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M2116 -312V-345q0-5 5-5H2346q5 0 5 5V-312Z" fill="#4a5a78"/><text x="2126" y="-333" fill="#fff" font-size="13" font-weight="600">Timer</text><text x="2126" y="-319" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="2126" y="-292" fill="#cfd5df">duration: 2</text>
+<text x="2126" y="-272" fill="#cfd5df">unscaled Time: False</text>
+<text x="2341" y="-292" fill="#cfd5df" text-anchor="end">started</text>
+<text x="2341" y="-272" fill="#cfd5df" text-anchor="end">completed</text>
+<rect x="133" y="-140" width="196" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M133 -102V-135q0-5 5-5H324q5 0 5 5V-102Z" fill="#5b5470"/><text x="143" y="-123" fill="#fff" font-size="13" font-weight="600">Screen To World Point</text><text x="143" y="-109" fill="#fff" fill-opacity=".7" font-size="11">Camera</text>
+<text x="143" y="-82" fill="#cfd5df">enter</text>
+<text x="143" y="-62" fill="#cfd5df">target</text>
+<text x="143" y="-42" fill="#cfd5df">position</text>
+<text x="319" y="-82" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="319" y="-62" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="2460" y="-228" width="136" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M2460 -190V-223q0-5 5-5H2591q5 0 5 5V-190Z" fill="#5b5470"/><text x="2470" y="-211" fill="#fff" font-size="13" font-weight="600">Set Body Type</text><text x="2470" y="-197" fill="#fff" fill-opacity=".7" font-size="11">Rigidbody2 D</text>
+<text x="2470" y="-170" fill="#cfd5df">assign</text>
+<text x="2470" y="-150" fill="#cfd5df">target: This</text>
+<text x="2470" y="-130" fill="#cfd5df">input: Dynamic</text>
+<rect x="669" y="342" width="255" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M669 380V347q0-5 5-5H919q5 0 5 5V380Z" fill="#1f7a8c"/><text x="679" y="359" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="679" y="373" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="679" y="400" fill="#cfd5df">name: getMouseWorldPosition</text>
+<text x="914" y="400" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="700" y="-387" width="169" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M700 -349V-382q0-5 5-5H864q5 0 5 5V-349Z" fill="#3f7d4f"/><text x="710" y="-370" fill="#fff" font-size="13" font-weight="600">On Mouse Down</text><text x="710" y="-356" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="710" y="-329" fill="#cfd5df">target: This</text>
+<text x="859" y="-329" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="2455" y="-372" width="150" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M2455 -334V-367q0-5 5-5H2600q5 0 5 5V-334Z" fill="#5b5470"/><text x="2465" y="-355" fill="#fff" font-size="13" font-weight="600">Set Body Type</text><text x="2465" y="-341" fill="#fff" fill-opacity=".7" font-size="11">Rigidbody2 D</text>
+<text x="2465" y="-314" fill="#cfd5df">assign</text>
+<text x="2465" y="-294" fill="#cfd5df">target: This</text>
+<text x="2465" y="-274" fill="#cfd5df">input: Kinematic</text>
+<rect x="323" y="-734" width="169" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M323 -696V-729q0-5 5-5H487q5 0 5 5V-696Z" fill="#3f7d4f"/><text x="333" y="-717" fill="#fff" font-size="13" font-weight="600">On Keyboard Input</text><text x="333" y="-703" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="333" y="-676" fill="#cfd5df">key: Home</text>
+<text x="333" y="-656" fill="#cfd5df">action: Down</text>
+<text x="482" y="-676" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-99" y="69" width="172" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-99 107V74q0-5 5-5H68q5 0 5 5V107Z" fill="#5b5470"/><text x="-89" y="86" fill="#fff" font-size="13" font-weight="600">Get Mouse Position</text><text x="-89" y="100" fill="#fff" fill-opacity=".7" font-size="11">Input</text>
+<text x="63" y="127" fill="#cfd5df" text-anchor="end">value</text>
+</svg>

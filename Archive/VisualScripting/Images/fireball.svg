@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-624 -586 2897 1055" width="1600" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-624" y="-586" width="2897" height="1055" fill="#22252b"/>
+<text x="-604" y="-552" fill="#e8eaee" font-size="22" font-weight="600">fireball</text>
+<rect x="99" y="-360" width="690" height="365" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="105" y="-368" fill="#b9c2d0" font-size="16">Vector 3 direction</text>
+<rect x="-584" y="-490" width="519" height="402" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-578" y="-498" fill="#b9c2d0" font-size="16">Get mouse position</text>
+<rect x="793" y="-364" width="1114" height="379" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="799" y="-372" fill="#b9c2d0" font-size="16">Set velocity</text>
+<rect x="106" y="78" width="664" height="351" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="112" y="70" fill="#b9c2d0" font-size="16">Vector 3 rotation</text>
+<rect x="774" y="74" width="843" height="350" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="780" y="66" fill="#b9c2d0" font-size="16">rotation value</text>
+<rect x="1626" y="68" width="607" height="355" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="1632" y="60" fill="#b9c2d0" font-size="16">Set rotation</text>
+<path d="M1789 217C1932 217 1932 216 2075 216" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-94 -280C165 -280 165 -265 424 -265" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M573 314C926 314 926 219 1280 219" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1883 -249C2596 -249 -258 314 456 314" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1397 219C1534 219 1534 217 1672 217" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M541 -265C1124 -265 1124 -249 1707 -249" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-415 -353C-352 -353 -352 -280 -290 -280" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-94 -260C31 -260 31 -188 156 -188" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M541 -245C599 -245 599 -183 657 -183" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-416 -245C-353 -245 -353 -260 -290 -260" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M2007 299C2041 299 2041 256 2075 256" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1612 300C1642 300 1642 277 1672 277" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M266 -188C345 -188 345 -225 424 -225" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-362 -141C-326 -141 -326 -240 -290 -240" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M973 358C1003 358 966 206 996 206" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M259 202C358 202 358 354 456 354" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1373 -24C1403 -24 1363 -198 1393 -198" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1144 -191C1268 -191 1268 -178 1393 -178" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M816 340C846 340 780 358 810 358" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-94 -260C28 -260 28 202 149 202" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M611 201C641 201 610 340 640 340" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M833 -183C863 -183 795 -182 825 -182" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1503 -198C1605 -198 1605 -209 1707 -209" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1789 237C1820 237 1820 319 1851 319" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M988 -182C1018 -182 964 -191 994 -191" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1391 354C1447 354 1447 300 1502 300" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1106 206C1193 206 1193 259 1280 259" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M259 222C358 222 358 334 456 334" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M547 -70C602 -70 602 -163 657 -163" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1106 226C1193 226 1193 239 1280 239" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M573 334C606 334 606 360 640 360" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M266 -168C345 -168 345 -245 424 -245" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1397 239C1449 239 1449 320 1502 320" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="994" y="-245" width="150" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M994 -207V-240q0-5 5-5H1139q5 0 5 5V-207Z" fill="#704a5e"/><text x="1004" y="-228" fill="#fff" font-size="13" font-weight="600">Expose</text><text x="1004" y="-214" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1004" y="-187" fill="#cfd5df">target</text>
+<text x="1134" y="-187" fill="#cfd5df" text-anchor="end">normalized</text>
+<rect x="391" y="-124" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M391 -86V-119q0-5 5-5H542q5 0 5 5V-86Z" fill="#5b5470"/><text x="401" y="-107" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="401" y="-93" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="401" y="-66" fill="#cfd5df">target: This</text>
+<text x="537" y="-66" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="156" y="-242" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M156 -204V-237q0-5 5-5H261q5 0 5 5V-204Z" fill="#704a5e"/><text x="166" y="-225" fill="#fff" font-size="13" font-weight="600">Expose</text><text x="166" y="-211" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="166" y="-184" fill="#cfd5df">target</text>
+<text x="256" y="-184" fill="#cfd5df" text-anchor="end">y</text>
+<text x="256" y="-164" fill="#cfd5df" text-anchor="end">x</text>
+<rect x="1851" y="245" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1851 283V250q0-5 5-5H2002q5 0 5 5V283Z" fill="#704a5e"/><text x="1861" y="262" fill="#fff" font-size="13" font-weight="600">Vector3 Sum</text><text x="1861" y="276" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1861" y="303" fill="#cfd5df">1: (0, 0, 280)</text>
+<text x="1861" y="323" fill="#cfd5df">0</text>
+<text x="1997" y="303" fill="#cfd5df" text-anchor="end">sum</text>
+<rect x="996" y="152" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M996 190V157q0-5 5-5H1101q5 0 5 5V190Z" fill="#704a5e"/><text x="1006" y="169" fill="#fff" font-size="13" font-weight="600">Expose</text><text x="1006" y="183" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1006" y="210" fill="#cfd5df">target</text>
+<text x="1096" y="210" fill="#cfd5df" text-anchor="end">x</text>
+<text x="1096" y="230" fill="#cfd5df" text-anchor="end">y</text>
+<rect x="810" y="304" width="163" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M810 342V309q0-5 5-5H968q5 0 5 5V342Z" fill="#704a5e"/><text x="820" y="321" fill="#fff" font-size="13" font-weight="600">Vector3 Normalize</text><text x="820" y="335" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="820" y="362" fill="#cfd5df">input</text>
+<text x="963" y="362" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="-290" y="-334" width="196" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M-290 -296V-329q0-5 5-5H-99q5 0 5 5V-296Z" fill="#5b5470"/><text x="-280" y="-317" fill="#fff" font-size="13" font-weight="600">Screen To World Point</text><text x="-280" y="-303" fill="#fff" fill-opacity=".7" font-size="11">Camera</text>
+<text x="-280" y="-276" fill="#cfd5df">enter</text>
+<text x="-280" y="-256" fill="#cfd5df">target</text>
+<text x="-280" y="-236" fill="#cfd5df">position</text>
+<text x="-104" y="-276" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="-104" y="-256" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="825" y="-236" width="163" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M825 -198V-231q0-5 5-5H983q5 0 5 5V-198Z" fill="#704a5e"/><text x="835" y="-219" fill="#fff" font-size="13" font-weight="600">Vector3 Normalize</text><text x="835" y="-205" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="835" y="-178" fill="#cfd5df">input</text>
+<text x="978" y="-178" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="-534" y="-195" width="172" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-534 -157V-190q0-5 5-5H-367q5 0 5 5V-157Z" fill="#5b5470"/><text x="-524" y="-178" fill="#fff" font-size="13" font-weight="600">Get Mouse Position</text><text x="-524" y="-164" fill="#fff" fill-opacity=".7" font-size="11">Input</text>
+<text x="-372" y="-137" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-526" y="-299" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-526 -261V-294q0-5 5-5H-421q5 0 5 5V-261Z" fill="#5b5470"/><text x="-516" y="-282" fill="#fff" font-size="13" font-weight="600">Get Main</text><text x="-516" y="-268" fill="#fff" fill-opacity=".7" font-size="11">Camera</text>
+<text x="-426" y="-241" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="456" y="260" width="117" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M456 298V265q0-5 5-5H568q5 0 5 5V298Z" fill="#5b5470"/><text x="466" y="277" fill="#fff" font-size="13" font-weight="600">Create</text><text x="466" y="291" fill="#fff" fill-opacity=".7" font-size="11">Vector3</text>
+<text x="466" y="318" fill="#cfd5df">enter</text>
+<text x="466" y="338" fill="#cfd5df">x</text>
+<text x="466" y="358" fill="#cfd5df">y</text>
+<text x="563" y="318" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="563" y="338" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="1217" y="-78" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1217 -40V-73q0-5 5-5H1368q5 0 5 5V-40Z" fill="#1f7a8c"/><text x="1227" y="-61" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="1227" y="-47" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="1227" y="-20" fill="#cfd5df">name: force</text>
+<text x="1227" y="0" fill="#cfd5df">object: This</text>
+<text x="1363" y="-20" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="1707" y="-303" width="176" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M1707 -265V-298q0-5 5-5H1878q5 0 5 5V-265Z" fill="#5b5470"/><text x="1717" y="-286" fill="#fff" font-size="13" font-weight="600">Set Velocity</text><text x="1717" y="-272" fill="#fff" fill-opacity=".7" font-size="11">Rigidbody2 D</text>
+<text x="1717" y="-245" fill="#cfd5df">assign</text>
+<text x="1717" y="-225" fill="#cfd5df">target: This</text>
+<text x="1717" y="-205" fill="#cfd5df">input</text>
+<text x="1873" y="-245" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="424" y="-319" width="117" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M424 -281V-314q0-5 5-5H536q5 0 5 5V-281Z" fill="#5b5470"/><text x="434" y="-302" fill="#fff" font-size="13" font-weight="600">Create</text><text x="434" y="-288" fill="#fff" fill-opacity=".7" font-size="11">Vector3</text>
+<text x="434" y="-261" fill="#cfd5df">enter</text>
+<text x="434" y="-241" fill="#cfd5df">x</text>
+<text x="434" y="-221" fill="#cfd5df">y</text>
+<text x="531" y="-261" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="531" y="-241" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="149" y="148" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M149 186V153q0-5 5-5H254q5 0 5 5V186Z" fill="#704a5e"/><text x="159" y="165" fill="#fff" font-size="13" font-weight="600">Expose</text><text x="159" y="179" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="159" y="206" fill="#cfd5df">target</text>
+<text x="249" y="206" fill="#cfd5df" text-anchor="end">y</text>
+<text x="249" y="226" fill="#cfd5df" text-anchor="end">x</text>
+<rect x="1393" y="-252" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1393 -214V-247q0-5 5-5H1498q5 0 5 5V-214Z" fill="#704a5e"/><text x="1403" y="-235" fill="#fff" font-size="13" font-weight="600">Multiply</text><text x="1403" y="-221" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1403" y="-194" fill="#cfd5df">b</text>
+<text x="1403" y="-174" fill="#cfd5df">a</text>
+<text x="1493" y="-194" fill="#cfd5df" text-anchor="end">product</text>
+<rect x="1672" y="163" width="117" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M1672 201V168q0-5 5-5H1784q5 0 5 5V201Z" fill="#5b5470"/><text x="1682" y="180" fill="#fff" font-size="13" font-weight="600">Create</text><text x="1682" y="194" fill="#fff" fill-opacity=".7" font-size="11">Vector3</text>
+<text x="1682" y="221" fill="#cfd5df">enter</text>
+<text x="1682" y="241" fill="#cfd5df">x: 0</text>
+<text x="1682" y="261" fill="#cfd5df">y: 0</text>
+<text x="1682" y="281" fill="#cfd5df">z</text>
+<text x="1779" y="221" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="1779" y="241" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="640" y="286" width="176" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M640 324V291q0-5 5-5H811q5 0 5 5V324Z" fill="#704a5e"/><text x="650" y="303" fill="#fff" font-size="13" font-weight="600">Subtract</text><text x="650" y="317" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="650" y="344" fill="#cfd5df">minuend</text>
+<text x="650" y="364" fill="#cfd5df">subtrahend</text>
+<text x="806" y="344" fill="#cfd5df" text-anchor="end">difference</text>
+<rect x="1502" y="246" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1502 284V251q0-5 5-5H1607q5 0 5 5V284Z" fill="#704a5e"/><text x="1512" y="263" fill="#fff" font-size="13" font-weight="600">Multiply</text><text x="1512" y="277" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1512" y="304" fill="#cfd5df">b</text>
+<text x="1512" y="324" fill="#cfd5df">a</text>
+<text x="1602" y="304" fill="#cfd5df" text-anchor="end">product</text>
+<rect x="1280" y="165" width="117" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M1280 203V170q0-5 5-5H1392q5 0 5 5V203Z" fill="#5b5470"/><text x="1290" y="182" fill="#fff" font-size="13" font-weight="600">Atan2</text><text x="1290" y="196" fill="#fff" fill-opacity=".7" font-size="11">Mathf</text>
+<text x="1290" y="223" fill="#cfd5df">enter</text>
+<text x="1290" y="243" fill="#cfd5df">y</text>
+<text x="1290" y="263" fill="#cfd5df">x</text>
+<text x="1387" y="223" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="1387" y="243" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="2075" y="162" width="155" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M2075 200V167q0-5 5-5H2225q5 0 5 5V200Z" fill="#5b5470"/><text x="2085" y="179" fill="#fff" font-size="13" font-weight="600">Set Euler Angles</text><text x="2085" y="193" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="2085" y="220" fill="#cfd5df">assign</text>
+<text x="2085" y="240" fill="#cfd5df">target: This</text>
+<text x="2085" y="260" fill="#cfd5df">input</text>
+<rect x="657" y="-237" width="176" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M657 -199V-232q0-5 5-5H828q5 0 5 5V-199Z" fill="#704a5e"/><text x="667" y="-220" fill="#fff" font-size="13" font-weight="600">Subtract</text><text x="667" y="-206" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="667" y="-179" fill="#cfd5df">minuend</text>
+<text x="667" y="-159" fill="#cfd5df">subtrahend</text>
+<text x="823" y="-179" fill="#cfd5df" text-anchor="end">difference</text>
+<rect x="455" y="147" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M455 185V152q0-5 5-5H606q5 0 5 5V185Z" fill="#5b5470"/><text x="465" y="164" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="465" y="178" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="465" y="205" fill="#cfd5df">target: This</text>
+<text x="601" y="205" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="1269" y="300" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M1269 338V305q0-5 5-5H1386q5 0 5 5V338Z" fill="#5b5470"/><text x="1279" y="317" fill="#fff" font-size="13" font-weight="600">Get Rad2 Deg</text><text x="1279" y="331" fill="#fff" fill-opacity=".7" font-size="11">Mathf</text>
+<text x="1381" y="358" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-525" y="-407" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-525 -369V-402q0-5 5-5H-420q5 0 5 5V-369Z" fill="#3f7d4f"/><text x="-515" y="-390" fill="#fff" font-size="13" font-weight="600">Start</text><text x="-515" y="-376" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-425" y="-349" fill="#cfd5df" text-anchor="end">trigger</text>
+</svg>

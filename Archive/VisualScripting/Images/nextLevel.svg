@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-947 -493 1872 730" width="1600" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-947" y="-493" width="1872" height="730" fill="#22252b"/>
+<text x="-927" y="-459" fill="#e8eaee" font-size="22" font-weight="600">nextLevel</text>
+<rect x="-907" y="-256" width="1792" height="453" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-901" y="-264" fill="#b9c2d0" font-size="16">Player reached finishpoint, load new level</text>
+<rect x="-173" y="-222" width="1040" height="405" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-167" y="-230" fill="#b9c2d0" font-size="16">Load next level in index</text>
+<rect x="-501" y="-221" width="322" height="305" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-495" y="-229" fill="#b9c2d0" font-size="16">Reset Boolean</text>
+<rect x="184" y="-215" width="199" height="176" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="190" y="-223" fill="#b9c2d0" font-size="16">Fade out</text>
+<rect x="671" y="-219" width="178" height="180" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="677" y="-227" fill="#b9c2d0" font-size="16">Fade in</text>
+<path d="M-463 -111C-410 -111 -410 -114 -357 -114" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M653 -126C683 -126 669 -134 699 -134" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-744 -121C-678 -121 -678 -111 -613 -111" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M378 -132C424 -132 424 -126 470 -126" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M62 -112C145 -112 145 -132 228 -132" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-135 -114C-105 -114 -123 -112 -93 -112" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-555 -320C-502 -320 -502 -355 -449 -355" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-667 -3C-637 -3 -643 -91 -613 -91" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M244 132C277 132 277 26 310 26" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M255 30C285 30 280 46 310 46" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-380 20C-350 20 -387 -74 -357 -74" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M420 26C450 26 440 -106 470 -106" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M62 -92C92 -92 78 30 108 30" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="108" y="-24" width="147" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M108 14V-19q0-5 5-5H250q5 0 5 5V14Z" fill="#5b5470"/><text x="118" y="-7" fill="#fff" font-size="13" font-weight="600">Get Build Index</text><text x="118" y="7" fill="#fff" fill-opacity=".7" font-size="11">Scene</text>
+<text x="118" y="34" fill="#cfd5df">target</text>
+<text x="245" y="34" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-665" y="-374" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-665 -336V-369q0-5 5-5H-560q5 0 5 5V-336Z" fill="#3f7d4f"/><text x="-655" y="-357" fill="#fff" font-size="13" font-weight="600">Start</text><text x="-655" y="-343" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-565" y="-316" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-869" y="-57" width="202" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-869 -19V-52q0-5 5-5H-672q5 0 5 5V-19Z" fill="#1f7a8c"/><text x="-859" y="-40" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-859" y="-26" fill="#fff" fill-opacity=".7" font-size="11">Application variable</text>
+<text x="-859" y="1" fill="#cfd5df">name: reachedFinish</text>
+<text x="-677" y="1" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="699" y="-188" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M699 -150V-183q0-5 5-5H817q5 0 5 5V-150Z" fill="#5b5470"/><text x="709" y="-171" fill="#fff" font-size="13" font-weight="600">Set Trigger</text><text x="709" y="-157" fill="#fff" fill-opacity=".7" font-size="11">Animator</text>
+<text x="709" y="-130" fill="#cfd5df">enter</text>
+<text x="709" y="-110" fill="#cfd5df">target: This</text>
+<text x="709" y="-90" fill="#cfd5df">name: Start</text>
+<rect x="-613" y="-165" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-613 -127V-160q0-5 5-5H-468q5 0 5 5V-127Z" fill="#4a5a78"/><text x="-603" y="-148" fill="#fff" font-size="13" font-weight="600">If</text><text x="-603" y="-134" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="-603" y="-107" fill="#cfd5df">enter</text>
+<text x="-603" y="-87" fill="#cfd5df">condition</text>
+<text x="-473" y="-107" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="-93" y="-166" width="155" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-93 -128V-161q0-5 5-5H57q5 0 5 5V-128Z" fill="#5b5470"/><text x="-83" y="-149" fill="#fff" font-size="13" font-weight="600">Get Active Scene</text><text x="-83" y="-135" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="-83" y="-108" fill="#cfd5df">enter</text>
+<text x="52" y="-108" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="52" y="-88" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="-866" y="-175" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-866 -137V-170q0-5 5-5H-749q5 0 5 5V-137Z" fill="#3f7d4f"/><text x="-856" y="-158" fill="#fff" font-size="13" font-weight="600">Fixed Update</text><text x="-856" y="-144" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-754" y="-117" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-490" y="-34" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-490 4V-29q0-5 5-5H-385q5 0 5 5V4Z" fill="#6b5a3a"/><text x="-480" y="-17" fill="#fff" font-size="13" font-weight="600">False</text><text x="-480" y="-3" fill="#fff" fill-opacity=".7" font-size="11">Boolean</text>
+<text x="-390" y="24" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="470" y="-180" width="183" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M470 -142V-175q0-5 5-5H648q5 0 5 5V-142Z" fill="#5b5470"/><text x="480" y="-163" fill="#fff" font-size="13" font-weight="600">Load Scene</text><text x="480" y="-149" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="480" y="-122" fill="#cfd5df">enter</text>
+<text x="480" y="-102" fill="#cfd5df">scene Build Index</text>
+<text x="643" y="-122" fill="#cfd5df" text-anchor="end">exit</text>
+<rect x="228" y="-186" width="150" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M228 -148V-181q0-5 5-5H373q5 0 5 5V-148Z" fill="#5b5470"/><text x="238" y="-169" fill="#fff" font-size="13" font-weight="600">Set Trigger</text><text x="238" y="-155" fill="#fff" fill-opacity=".7" font-size="11">Animator</text>
+<text x="238" y="-128" fill="#cfd5df">enter</text>
+<text x="238" y="-108" fill="#cfd5df">target: This</text>
+<text x="238" y="-88" fill="#cfd5df">name: End</text>
+<text x="368" y="-128" fill="#cfd5df" text-anchor="end">exit</text>
+<rect x="310" y="-28" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M310 10V-23q0-5 5-5H415q5 0 5 5V10Z" fill="#704a5e"/><text x="320" y="-11" fill="#fff" font-size="13" font-weight="600">Sum</text><text x="320" y="3" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="320" y="30" fill="#cfd5df">1</text>
+<text x="320" y="50" fill="#cfd5df">0</text>
+<text x="410" y="30" fill="#cfd5df" text-anchor="end">sum</text>
+<rect x="-357" y="-168" width="222" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M-357 -130V-163q0-5 5-5H-140q5 0 5 5V-130Z" fill="#1f7a8c"/><text x="-347" y="-151" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="-347" y="-137" fill="#fff" fill-opacity=".7" font-size="11">Application variable</text>
+<text x="-347" y="-110" fill="#cfd5df">assign</text>
+<text x="-347" y="-90" fill="#cfd5df">name: reachedFinish</text>
+<text x="-347" y="-70" fill="#cfd5df">input</text>
+<text x="-145" y="-110" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="-449" y="-409" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M-449 -371V-404q0-5 5-5H-331q5 0 5 5V-371Z" fill="#5b5470"/><text x="-439" y="-392" fill="#fff" font-size="13" font-weight="600">Set Trigger</text><text x="-439" y="-378" fill="#fff" fill-opacity=".7" font-size="11">Animator</text>
+<text x="-439" y="-351" fill="#cfd5df">enter</text>
+<text x="-439" y="-331" fill="#cfd5df">target: This</text>
+<text x="-439" y="-311" fill="#cfd5df">name: Start</text>
+<rect x="134" y="78" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M134 116V83q0-5 5-5H239q5 0 5 5V116Z" fill="#6b5a3a"/><text x="144" y="95" fill="#fff" font-size="13" font-weight="600">1</text><text x="144" y="109" fill="#fff" fill-opacity=".7" font-size="11">Int32</text>
+<text x="234" y="136" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="-288" y="-397" width="164" height="100" fill="#f3df8a"/><text x="-278" y="-375" fill="#222" font-weight="600">Fade in I assume?</text><text x="-278" y="-355" fill="#222"></text>
+</svg>

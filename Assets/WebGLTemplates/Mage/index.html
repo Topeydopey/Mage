@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <style>
+      html, body { height: 100%; margin: 0; overflow: hidden; background: #0b0d12; }
+      canvas { display: block; width: 100%; height: 100%; outline: none; }
+      #loading { position: fixed; inset: 0; display: grid; place-items: center; background: #0b0d12; }
+      #bar { width: min(320px, 60vw); height: 6px; background: #2d7078; }
+      #fill { width: 0; height: 100%; background: #00e4ff; }
+      #play { position: fixed; inset: 0; border: 0; background: #0b0d12b3; color: #e8eaee; font: 600 28px system-ui, sans-serif; cursor: pointer; }
+      #error { max-width: 32rem; padding: 1rem; color: #e8eaee; font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="loading"><div id="bar"><div id="fill"></div></div></div>
+    <button id="play" hidden>Click to play</button>
+
+    <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+    <script>
+      const canvas = document.querySelector("#unity-canvas");
+      const loading = document.querySelector("#loading");
+      const play = document.querySelector("#play");
+
+      // Right and middle click are game controls: no context menu, no auto-scroll.
+      window.addEventListener("contextmenu", (e) => e.preventDefault());
+      window.addEventListener("mousedown", (e) => { if (e.button === 1) e.preventDefault(); });
+      canvas.addEventListener("pointerdown", () => canvas.focus());
+
+      // On itch.io the game runs in a frame, and keys go to the page around it until the frame has focus.
+      // Say so, instead of leaving the player with controls that do nothing.
+      const showPlayPrompt = () => { play.hidden = document.hasFocus(); };
+
+      createUnityInstance(canvas, {
+        dataUrl: "Build/{{{ DATA_FILENAME }}}",
+        frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+        workerUrl: "Build/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+        codeUrl: "Build/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+        symbolsUrl: "Build/{{{ SYMBOLS_FILENAME }}}",
+#endif
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      }, (progress) => {
+        document.querySelector("#fill").style.width = `${progress * 100}%`;
+      }).then(() => {
+        loading.remove();
+        canvas.focus();
+        window.addEventListener("focus", showPlayPrompt);
+        window.addEventListener("blur", showPlayPrompt);
+        // Also check regularly: a click during loading can move focus away without any event afterwards.
+        setInterval(showPlayPrompt, 500);
+      }).catch((message) => {
+        const text = document.createElement("p");
+        text.id = "error";
+        text.textContent = `The game could not start: ${message}`;
+        loading.replaceChildren(text);
+      });
+    </script>
+  </body>
+</html>

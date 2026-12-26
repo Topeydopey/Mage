@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-286 -481 2231 739" width="1600" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-286" y="-481" width="2231" height="739" fill="#22252b"/>
+<text x="-266" y="-447" fill="#e8eaee" font-size="22" font-weight="600">ambience</text>
+<rect x="-246" y="-385" width="1074" height="603" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-240" y="-393" fill="#b9c2d0" font-size="16">Play random selected audio</text>
+<rect x="857" y="-264" width="1048" height="403" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="863" y="-272" fill="#b9c2d0" font-size="16">Stop once reached The End</text>
+<path d="M-93 -282C128 -282 128 -170 349 -170" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1009 -149C1171 -149 1171 -161 1333 -161" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M817 -180C1052 -180 115 -170 349 -170" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1646 -161C1682 -161 1682 -166 1718 -166" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M518 -170C550 -170 550 -180 582 -180" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1483 -161C1513 -161 1466 -161 1496 -161" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M1686 -39C1716 -39 1688 -146 1718 -146" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M66 -168C208 -168 208 -150 349 -150" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M226 -48C287 -48 287 -130 349 -130" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-69 -35C13 -35 13 -28 95 -28" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M302 118C406 118 -9 -48 95 -48" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1274 -49C1304 -49 1303 -141 1333 -141" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1061 -45C1102 -45 1102 -49 1143 -49" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-179" y="-89" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-179 -51V-84q0-5 5-5H-74q5 0 5 5V-51Z" fill="#6b5a3a"/><text x="-169" y="-72" fill="#fff" font-size="13" font-weight="600">[4 items]</text><text x="-169" y="-58" fill="#fff" fill-opacity=".7" font-size="11">AotList</text>
+<text x="-79" y="-31" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="898" y="-99" width="163" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M898 -61V-94q0-5 5-5H1056q5 0 5 5V-61Z" fill="#5b5470"/><text x="908" y="-82" fill="#fff" font-size="13" font-weight="600">Get Scene By Name</text><text x="908" y="-68" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="908" y="-41" fill="#cfd5df">name: End</text>
+<text x="1051" y="-41" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="1143" y="-103" width="131" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M1143 -65V-98q0-5 5-5H1269q5 0 5 5V-65Z" fill="#5b5470"/><text x="1153" y="-86" fill="#fff" font-size="13" font-weight="600">Get Is Loaded</text><text x="1153" y="-72" fill="#fff" fill-opacity=".7" font-size="11">Scene</text>
+<text x="1153" y="-45" fill="#cfd5df">target</text>
+<text x="1264" y="-45" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="1576" y="-93" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M1576 -55V-88q0-5 5-5H1681q5 0 5 5V-55Z" fill="#704a5e"/><text x="1586" y="-76" fill="#fff" font-size="13" font-weight="600">This</text><text x="1586" y="-62" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="1676" y="-35" fill="#cfd5df" text-anchor="end">self</text>
+<rect x="1718" y="-220" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1718 -182V-215q0-5 5-5H1823q5 0 5 5V-182Z" fill="#5b5470"/><text x="1728" y="-203" fill="#fff" font-size="13" font-weight="600">Destroy</text><text x="1728" y="-189" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="1728" y="-162" fill="#cfd5df">enter</text>
+<text x="1728" y="-142" fill="#cfd5df">obj</text>
+<rect x="899" y="-203" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M899 -165V-198q0-5 5-5H1004q5 0 5 5V-165Z" fill="#3f7d4f"/><text x="909" y="-186" fill="#fff" font-size="13" font-weight="600">Update</text><text x="909" y="-172" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="999" y="-145" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="582" y="-234" width="235" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M582 -196V-229q0-5 5-5H812q5 0 5 5V-196Z" fill="#4a5a78"/><text x="592" y="-217" fill="#fff" font-size="13" font-weight="600">Timer</text><text x="592" y="-203" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="592" y="-176" fill="#cfd5df">start</text>
+<text x="592" y="-156" fill="#cfd5df">duration: 18</text>
+<text x="592" y="-136" fill="#cfd5df">unscaled Time: False</text>
+<text x="807" y="-176" fill="#cfd5df" text-anchor="end">completed</text>
+<rect x="1333" y="-215" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1333 -177V-210q0-5 5-5H1478q5 0 5 5V-177Z" fill="#4a5a78"/><text x="1343" y="-198" fill="#fff" font-size="13" font-weight="600">If</text><text x="1343" y="-184" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="1343" y="-157" fill="#cfd5df">enter</text>
+<text x="1343" y="-137" fill="#cfd5df">condition</text>
+<text x="1473" y="-157" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="-203" y="-336" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-203 -298V-331q0-5 5-5H-98q5 0 5 5V-298Z" fill="#3f7d4f"/><text x="-193" y="-319" fill="#fff" font-size="13" font-weight="600">Start</text><text x="-193" y="-305" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-103" y="-278" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="349" y="-224" width="169" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M349 -186V-219q0-5 5-5H513q5 0 5 5V-186Z" fill="#5b5470"/><text x="359" y="-207" fill="#fff" font-size="13" font-weight="600">Play One Shot</text><text x="359" y="-193" fill="#fff" fill-opacity=".7" font-size="11">Audio Source</text>
+<text x="359" y="-166" fill="#cfd5df">enter</text>
+<text x="359" y="-146" fill="#cfd5df">target</text>
+<text x="359" y="-126" fill="#cfd5df">clip</text>
+<text x="359" y="-106" fill="#cfd5df">volume Scale: 1</text>
+<text x="508" y="-166" fill="#cfd5df" text-anchor="end">exit</text>
+<rect x="-90" y="-222" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-90 -184V-217q0-5 5-5H61q5 0 5 5V-184Z" fill="#1f7a8c"/><text x="-80" y="-205" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-80" y="-191" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-80" y="-164" fill="#cfd5df">name: Source</text>
+<text x="-80" y="-144" fill="#cfd5df">object: This</text>
+<text x="56" y="-164" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="113" y="64" width="189" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M113 102V69q0-5 5-5H297q5 0 5 5V102Z" fill="#5b5470"/><text x="123" y="81" fill="#fff" font-size="13" font-weight="600">Range</text><text x="123" y="95" fill="#fff" fill-opacity=".7" font-size="11">Random</text>
+<text x="123" y="122" fill="#cfd5df">min Inclusive: 0</text>
+<text x="123" y="142" fill="#cfd5df">max Exclusive: 3</text>
+<text x="292" y="122" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="95" y="-102" width="131" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M95 -64V-97q0-5 5-5H221q5 0 5 5V-64Z" fill="#704a5e"/><text x="105" y="-85" fill="#fff" font-size="13" font-weight="600">Get List Item</text><text x="105" y="-71" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="105" y="-44" fill="#cfd5df">index</text>
+<text x="105" y="-24" fill="#cfd5df">list</text>
+<text x="216" y="-44" fill="#cfd5df" text-anchor="end">item</text>
+<rect x="1496" y="-215" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M1496 -177V-210q0-5 5-5H1641q5 0 5 5V-177Z" fill="#5b5470"/><text x="1506" y="-198" fill="#fff" font-size="13" font-weight="600">Stop</text><text x="1506" y="-184" fill="#fff" fill-opacity=".7" font-size="11">Audio Source</text>
+<text x="1506" y="-157" fill="#cfd5df">enter</text>
+<text x="1506" y="-137" fill="#cfd5df">target: This</text>
+<text x="1636" y="-157" fill="#cfd5df" text-anchor="end">exit</text>
+</svg>

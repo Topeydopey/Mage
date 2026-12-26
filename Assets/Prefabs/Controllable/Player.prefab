@@ -87,7 +87,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8976093293927868433}
-  - component: {fileID: 7937376860853003157}
   - component: {fileID: 1729435077336143291}
   - component: {fileID: 7032872186532954256}
   m_Layer: 0
@@ -112,21 +111,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6583575710529776374}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7937376860853003157
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2542943179755884044}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!95 &1729435077336143291
 Animator:
   serializedVersion: 7
@@ -217,9 +201,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6583575710529776374}
-  - component: {fileID: 2762179824130488908}
-  - component: {fileID: 6962296506750967543}
   - component: {fileID: 8561448772276234944}
+  - component: {fileID: 9015223423253944119}
   m_Layer: 0
   m_Name: ProjectilePoint
   m_TagString: Untagged
@@ -244,45 +227,6 @@ Transform:
   - {fileID: 8976093293927868433}
   m_Father: {fileID: 4541607743769343649}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2762179824130488908
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2690658092139439361}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"mousePos","value":{"x":0.0,"y":0.0,"z":0.0,"$type":"UnityEngine.Vector3"},"typeHandle":{"Identification":"UnityEngine.Vector3,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"cursorTransform","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"canFire","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"timeBetweenFiring","value":{"$content":0.7,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"timer","value":{"$content":0.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"runes","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences:
-    - {fileID: 8841679012352240907}
-    - {fileID: 2542943179755884044}
---- !u!114 &6962296506750967543
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2690658092139439361}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
-    _objectReferences:
-    - {fileID: 11400000, guid: 0a156ab6bcc953c489df4a0bc3633d52, type: 2}
 --- !u!82 &8561448772276234944
 AudioSource:
   m_ObjectHideFlags: 0
@@ -380,6 +324,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9015223423253944119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2690658092139439361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4042963910d98f42bdbc76da5ea9e29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mage::PlayerShooting
+  fireAction: {fileID: -3133550216378066334, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  fireballPrefab: {fileID: 8294554063038279991, guid: ff7a0ad71b6b0014c84d3043d8ef7556, type: 3}
+  muzzle: {fileID: 8841679012352240907}
+  runes: {fileID: 1729435077336143291}
+  castTime: 1.2
+  cooldown: 0.7
+  castClip: {fileID: 8300000, guid: dd260edd5b8be964aa29d6050b2c3fe1, type: 3}
+  castVolume: 0.3
+  fireClip: {fileID: 8300000, guid: 79954069b9ac17f43aa1f0c60f117a96, type: 3}
+  fireVolume: 0.1
 --- !u!1 &4992021119233814576
 GameObject:
   m_ObjectHideFlags: 0
@@ -515,6 +481,7 @@ GameObject:
   - component: {fileID: 1477048291744205824}
   - component: {fileID: 67853601835027686}
   - component: {fileID: 2463628952795458544}
+  - component: {fileID: 622146304727174136}
   m_Layer: 0
   m_Name: Virtual Camera
   m_TagString: Untagged
@@ -592,6 +559,18 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0}
   m_ApplyAfter: 1
   m_PreserveComposition: 0
+--- !u!114 &622146304727174136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5388127684003984441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b6e5a4708c37bd46879755bd2f08ab9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mage::CameraFit
 --- !u!1 &6549122281033181065
 GameObject:
   m_ObjectHideFlags: 0
@@ -749,14 +728,13 @@ GameObject:
   - component: {fileID: 5344143445628091452}
   - component: {fileID: 8081396255954465059}
   - component: {fileID: 9139757106198312531}
-  - component: {fileID: 2860963556981841294}
   - component: {fileID: 3825819869234081830}
   - component: {fileID: 3149563343581097789}
-  - component: {fileID: 8504004006632788336}
   - component: {fileID: 9193198929748017840}
   - component: {fileID: 6423656411435966525}
-  - component: {fileID: 4318328418645752158}
   - component: {fileID: 6373101397147159312}
+  - component: {fileID: 729081825162538120}
+  - component: {fileID: 7916416886105511793}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -950,24 +928,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.0048478544, y: -0.0044054687}
   m_Radius: 0.49603245
---- !u!114 &2860963556981841294
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8239038208598459443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"moveSpeed","value":{"$content":4.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"jumpForce","value":{"$content":12.0,"$type":"System.Single"},"typeHandle":{"Identification":"System.Single,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"startPos","value":{"x":0.0,"y":0.0,"$type":"UnityEngine.Vector2"},"typeHandle":{"Identification":"UnityEngine.Vector2,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!81 &3825819869234081830
 AudioListener:
   m_ObjectHideFlags: 0
@@ -1073,22 +1033,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &8504004006632788336
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8239038208598459443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
-    _objectReferences:
-    - {fileID: 11400000, guid: 0baaa03405c82004c887f67e47ac72c7, type: 2}
 --- !u!114 &9193198929748017840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1133,8 +1077,8 @@ MonoBehaviour:
     m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0
-  m_PreviousEdgeProcessing: 1
-  m_PreviousShadowCastingSource: 1
+  m_PreviousEdgeProcessing: 0
+  m_PreviousShadowCastingSource: 0
   m_PreviousShadowShape2DSource: {fileID: 0}
   references:
     version: 2
@@ -1193,22 +1137,6 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
---- !u!114 &4318328418645752158
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8239038208598459443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _data:
-    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
-    _objectReferences:
-    - {fileID: 11400000, guid: 01bcc45be2fe2704882ae6b09767b5cc, type: 2}
 --- !u!114 &6373101397147159312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1231,9 +1159,41 @@ MonoBehaviour:
   airLinearDamping: 2
   jumpForce: 17
   resetVerticalVelocityOnJump: 1
+  coyoteTime: 0.1
+  jumpBufferTime: 0.1
   groundCheckPoint: {fileID: 1055768972436030}
   groundCheckRadius: 0.45
   groundCheckDistance: 0.1
   groundLayer:
     serializedVersion: 2
     m_Bits: 128
+--- !u!114 &729081825162538120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8239038208598459443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5ddc05962139344ca3d2adadffb8459, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mage::PlayerLife
+  restartAction: {fileID: 8622910230610781035, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  obstacleTag: Obstacle
+--- !u!114 &7916416886105511793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8239038208598459443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e047959a3babc1f49a673e111609e7e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mage::SlowMotion
+  slowMotionAction: {fileID: 5114316158406792447, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  slowTimeScale: 0.2
+  duration: 0.7
+  slowDownClip: {fileID: 8300000, guid: 0840eec7968765547a32c2a76aaf0303, type: 3}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-432 -315 1639 341" width="1600" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-432" y="-315" width="1639" height="341" fill="#22252b"/>
+<text x="-412" y="-281" fill="#e8eaee" font-size="22" font-weight="600">Level 3 - Destructable Block</text>
+<path d="M-212 -74C-165 -74 -165 -66 -118 -66" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M51 -66C81 -66 49 -79 79 -79" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M229 -79C259 -79 214 -80 244 -80" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M433 -80C463 -80 462 -160 492 -160" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M668 -160C710 -160 710 -191 752 -191" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M987 -191C1017 -191 1014 -178 1044 -178" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-212 -54C-165 -54 -165 -46 -118 -46" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M51 -46C81 -46 49 -59 79 -59" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="244" y="-134" width="189" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M244 -96V-129q0-5 5-5H428q5 0 5 5V-96Z" fill="#5b5470"/><text x="254" y="-117" fill="#fff" font-size="13" font-weight="600">Set Body Type</text><text x="254" y="-103" fill="#fff" fill-opacity=".7" font-size="11">Rigidbody2 D</text>
+<text x="254" y="-76" fill="#cfd5df">assign</text>
+<text x="254" y="-56" fill="#cfd5df">target: This</text>
+<text x="254" y="-36" fill="#cfd5df">input: Dynamic</text>
+<text x="423" y="-76" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="-392" y="-128" width="180" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-392 -90V-123q0-5 5-5H-217q5 0 5 5V-90Z" fill="#3f7d4f"/><text x="-382" y="-111" fill="#fff" font-size="13" font-weight="600">On Trigger Enter2 D</text><text x="-382" y="-97" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-382" y="-70" fill="#cfd5df">target: This</text>
+<text x="-222" y="-70" fill="#cfd5df" text-anchor="end">trigger</text>
+<text x="-222" y="-50" fill="#cfd5df" text-anchor="end">collider</text>
+<rect x="-118" y="-120" width="169" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M-118 -82V-115q0-5 5-5H46q5 0 5 5V-82Z" fill="#5b5470"/><text x="-108" y="-103" fill="#fff" font-size="13" font-weight="600">Compare Tag</text><text x="-108" y="-89" fill="#fff" fill-opacity=".7" font-size="11">Game Object</text>
+<text x="-108" y="-62" fill="#cfd5df">enter</text>
+<text x="-108" y="-42" fill="#cfd5df">target</text>
+<text x="-108" y="-22" fill="#cfd5df">tag: Fireball</text>
+<text x="41" y="-62" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="41" y="-42" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="79" y="-133" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M79 -95V-128q0-5 5-5H224q5 0 5 5V-95Z" fill="#4a5a78"/><text x="89" y="-116" fill="#fff" font-size="13" font-weight="600">If</text><text x="89" y="-102" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="89" y="-75" fill="#cfd5df">enter</text>
+<text x="89" y="-55" fill="#cfd5df">condition</text>
+<text x="219" y="-75" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="492" y="-214" width="176" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M492 -176V-209q0-5 5-5H663q5 0 5 5V-176Z" fill="#5b5470"/><text x="502" y="-197" fill="#fff" font-size="13" font-weight="600">Set Enabled</text><text x="502" y="-183" fill="#fff" fill-opacity=".7" font-size="11">Box Collider2 D</text>
+<text x="502" y="-156" fill="#cfd5df">assign</text>
+<text x="502" y="-136" fill="#cfd5df">target: This</text>
+<text x="502" y="-116" fill="#cfd5df">input: False</text>
+<text x="658" y="-156" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="752" y="-245" width="235" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M752 -207V-240q0-5 5-5H982q5 0 5 5V-207Z" fill="#4a5a78"/><text x="762" y="-228" fill="#fff" font-size="13" font-weight="600">Timer</text><text x="762" y="-214" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="762" y="-187" fill="#cfd5df">start</text>
+<text x="762" y="-167" fill="#cfd5df">duration: 0.5</text>
+<text x="762" y="-147" fill="#cfd5df">unscaled Time: False</text>
+<text x="977" y="-187" fill="#cfd5df" text-anchor="end">completed</text>
+<rect x="1044" y="-232" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M1044 -194V-227q0-5 5-5H1162q5 0 5 5V-194Z" fill="#5b5470"/><text x="1054" y="-215" fill="#fff" font-size="13" font-weight="600">Set Enabled</text><text x="1054" y="-201" fill="#fff" fill-opacity=".7" font-size="11">Box Collider2 D</text>
+<text x="1054" y="-174" fill="#cfd5df">assign</text>
+<text x="1054" y="-154" fill="#cfd5df">target: This</text>
+<text x="1054" y="-134" fill="#cfd5df">input: True</text>
+</svg>

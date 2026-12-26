@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -321 1034 353" width="1034" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-240" y="-321" width="1034" height="353" fill="#22252b"/>
+<text x="-220" y="-287" fill="#e8eaee" font-size="22" font-weight="600">End - Death border</text>
+<path d="M-4 -107C65 -107 65 -60 134 -60" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M290 -60C320 -60 299 -90 329 -90" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M479 -90C509 -90 450 -171 480 -171" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M597 -171C627 -171 614 -83 644 -83" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-4 -87C65 -87 65 -40 134 -40" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M290 -40C320 -40 299 -70 329 -70" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M399 -197C440 -197 440 -151 480 -151" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-200" y="-161" width="196" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-200 -123V-156q0-5 5-5H-9q5 0 5 5V-123Z" fill="#3f7d4f"/><text x="-190" y="-144" fill="#fff" font-size="13" font-weight="600">On Collision Enter2 D</text><text x="-190" y="-130" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-190" y="-103" fill="#cfd5df">target: This</text>
+<text x="-14" y="-103" fill="#cfd5df" text-anchor="end">trigger</text>
+<text x="-14" y="-83" fill="#cfd5df" text-anchor="end">collider</text>
+<rect x="134" y="-114" width="156" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M134 -76V-109q0-5 5-5H285q5 0 5 5V-76Z" fill="#5b5470"/><text x="144" y="-97" fill="#fff" font-size="13" font-weight="600">Compare Tag</text><text x="144" y="-83" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="144" y="-56" fill="#cfd5df">enter</text>
+<text x="144" y="-36" fill="#cfd5df">target</text>
+<text x="144" y="-16" fill="#cfd5df">tag: Player</text>
+<text x="280" y="-56" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="280" y="-36" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="329" y="-144" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M329 -106V-139q0-5 5-5H474q5 0 5 5V-106Z" fill="#4a5a78"/><text x="339" y="-127" fill="#fff" font-size="13" font-weight="600">If</text><text x="339" y="-113" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="339" y="-86" fill="#cfd5df">enter</text>
+<text x="339" y="-66" fill="#cfd5df">condition</text>
+<text x="469" y="-86" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="644" y="-137" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M644 -99V-132q0-5 5-5H749q5 0 5 5V-99Z" fill="#5b5470"/><text x="654" y="-120" fill="#fff" font-size="13" font-weight="600">Quit</text><text x="654" y="-106" fill="#fff" fill-opacity=".7" font-size="11">Application</text>
+<text x="654" y="-79" fill="#cfd5df">enter</text>
+<rect x="480" y="-225" width="117" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M480 -187V-220q0-5 5-5H592q5 0 5 5V-187Z" fill="#5b5470"/><text x="490" y="-208" fill="#fff" font-size="13" font-weight="600">Log</text><text x="490" y="-194" fill="#fff" fill-opacity=".7" font-size="11">Debug</text>
+<text x="490" y="-167" fill="#cfd5df">enter</text>
+<text x="490" y="-147" fill="#cfd5df">message</text>
+<text x="587" y="-167" fill="#cfd5df" text-anchor="end">exit</text>
+<rect x="289" y="-251" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M289 -213V-246q0-5 5-5H394q5 0 5 5V-213Z" fill="#6b5a3a"/><text x="299" y="-234" fill="#fff" font-size="13" font-weight="600">Border Hit</text><text x="299" y="-220" fill="#fff" fill-opacity=".7" font-size="11">String</text>
+<text x="389" y="-193" fill="#cfd5df" text-anchor="end">output</text>
+</svg>

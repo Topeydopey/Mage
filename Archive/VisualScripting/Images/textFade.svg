@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="189 -263 804 428" width="804" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="189" y="-263" width="804" height="428" fill="#22252b"/>
+<text x="209" y="-229" fill="#e8eaee" font-size="22" font-weight="600">textFade</text>
+<path d="M664 -139C707 -139 707 -44 751 -44" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M358 -106C396 -106 396 -139 435 -139" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M431 93C591 93 591 -4 751 -4" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="751" y="-98" width="202" height="146" rx="5" fill="#343841" stroke="#11131a"/><path d="M751 -60V-93q0-5 5-5H948q5 0 5 5V-60Z" fill="#5b5470"/><text x="761" y="-81" fill="#fff" font-size="13" font-weight="600">Cross Fade Alpha</text><text x="761" y="-67" fill="#fff" fill-opacity=".7" font-size="11">Text Mesh Pro UGUI</text>
+<text x="761" y="-40" fill="#cfd5df">enter</text>
+<text x="761" y="-20" fill="#cfd5df">target: This</text>
+<text x="761" y="0" fill="#cfd5df">alpha</text>
+<text x="761" y="20" fill="#cfd5df">duration: 15</text>
+<text x="761" y="40" fill="#cfd5df">ignore Time Scale: False</text>
+<rect x="229" y="39" width="202" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M229 77V44q0-5 5-5H426q5 0 5 5V77Z" fill="#1f7a8c"/><text x="239" y="56" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="239" y="70" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="239" y="97" fill="#cfd5df">name: fadePerSecond</text>
+<text x="239" y="117" fill="#cfd5df">object: This</text>
+<text x="421" y="97" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="435" y="-193" width="229" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M435 -155V-188q0-5 5-5H659q5 0 5 5V-155Z" fill="#4a5a78"/><text x="445" y="-176" fill="#fff" font-size="13" font-weight="600">Timer</text><text x="445" y="-162" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="445" y="-135" fill="#cfd5df">start</text>
+<text x="445" y="-115" fill="#cfd5df">duration: 1</text>
+<text x="445" y="-95" fill="#cfd5df">unscaled Time: True</text>
+<text x="654" y="-135" fill="#cfd5df" text-anchor="end">completed</text>
+<rect x="248" y="-160" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M248 -122V-155q0-5 5-5H353q5 0 5 5V-122Z" fill="#3f7d4f"/><text x="258" y="-143" fill="#fff" font-size="13" font-weight="600">Start</text><text x="258" y="-129" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="348" y="-102" fill="#cfd5df" text-anchor="end">trigger</text>
+</svg>

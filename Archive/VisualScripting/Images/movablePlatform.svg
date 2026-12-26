@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-442 -345 1408 2078" width="1408" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-442" y="-345" width="1408" height="2078" fill="#22252b"/>
+<text x="-422" y="-311" fill="#e8eaee" font-size="22" font-weight="600">movablePlatform</text>
+<rect x="-402" y="969" width="893" height="725" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-396" y="961" fill="#b9c2d0" font-size="16">Moving platform to target pos</text>
+<rect x="-215" y="-249" width="659" height="376" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-209" y="-257" fill="#b9c2d0" font-size="16">Setting Initial Pos Of Platform</text>
+<rect x="-234" y="169" width="1160" height="391" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-228" y="161" fill="#b9c2d0" font-size="16">Platform reached pos 1?</text>
+<rect x="-225" y="576" width="1152" height="375" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-219" y="568" fill="#b9c2d0" font-size="16">Platform reached pos 2?</text>
+<path d="M-71 -96C88 -96 88 -130 248 -130" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M475 280C626 280 626 268 777 268" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M543 680C651 680 651 661 760 661" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-255 1108C2 1108 2 1108 258 1108" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M475 300C516 300 352 680 393 680" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M756 424C786 424 747 328 777 328" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M160 52C204 52 204 -70 248 -70" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-36 57C1 57 1 52 38 52" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-199 1372C-108 1372 -108 1240 -17 1240" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M287 803C340 803 340 700 393 700" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-32 898C-2 898 -40 897 -10 897" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M144 775C174 775 147 803 177 803" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-82 500C-52 500 -84 498 -54 498" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-208 1517C-172 1517 -172 1503 -136 1503" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M709 833C739 833 730 721 760 721" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-207 1259C-112 1259 -112 1220 -17 1220" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M536 864C566 864 557 833 587 833" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M68 498C110 498 110 369 151 369" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M100 376C130 376 121 389 151 389" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-224 1639C-180 1639 -180 1523 -136 1523" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M621 491C651 491 604 424 634 424" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-26 1503C4 1503 -47 1260 -17 1260" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M185 1220C222 1220 222 1148 258 1148" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M112 897C145 897 145 823 177 823" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M261 369C291 369 289 280 319 280" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-181" y="-150" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-181 -112V-145q0-5 5-5H-76q5 0 5 5V-112Z" fill="#3f7d4f"/><text x="-171" y="-133" fill="#fff" font-size="13" font-weight="600">Start</text><text x="-171" y="-119" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-81" y="-92" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-365" y="1054" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-365 1092V1059q0-5 5-5H-260q5 0 5 5V1092Z" fill="#3f7d4f"/><text x="-355" y="1071" fill="#fff" font-size="13" font-weight="600">Update</text><text x="-355" y="1085" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-265" y="1112" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-12" y="721" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-12 759V726q0-5 5-5H139q5 0 5 5V759Z" fill="#5b5470"/><text x="-2" y="738" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-2" y="752" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-2" y="779" fill="#cfd5df">target: This</text>
+<text x="134" y="779" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-136" y="1449" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-136 1487V1454q0-5 5-5H-31q5 0 5 5V1487Z" fill="#704a5e"/><text x="-126" y="1466" fill="#fff" font-size="13" font-weight="600">Multiply</text><text x="-126" y="1480" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="-126" y="1507" fill="#cfd5df">a</text>
+<text x="-126" y="1527" fill="#cfd5df">b</text>
+<text x="-36" y="1507" fill="#cfd5df" text-anchor="end">product</text>
+<rect x="-17" y="1166" width="202" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M-17 1204V1171q0-5 5-5H180q5 0 5 5V1204Z" fill="#5b5470"/><text x="-7" y="1183" fill="#fff" font-size="13" font-weight="600">Move Towards</text><text x="-7" y="1197" fill="#fff" fill-opacity=".7" font-size="11">Vector2</text>
+<text x="-7" y="1224" fill="#cfd5df">current</text>
+<text x="-7" y="1244" fill="#cfd5df">target</text>
+<text x="-7" y="1264" fill="#cfd5df">max Distance Delta</text>
+<text x="175" y="1224" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="-10" y="843" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-10 881V848q0-5 5-5H107q5 0 5 5V881Z" fill="#5b5470"/><text x="0" y="860" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="0" y="874" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="0" y="901" fill="#cfd5df">target</text>
+<text x="102" y="901" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-188" y="844" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-188 882V849q0-5 5-5H-37q5 0 5 5V882Z" fill="#1f7a8c"/><text x="-178" y="861" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-178" y="875" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-178" y="902" fill="#cfd5df">name: Point2</text>
+<text x="-178" y="922" fill="#cfd5df">object: This</text>
+<text x="-42" y="902" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-363" y="1585" width="139" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-363 1623V1590q0-5 5-5H-229q5 0 5 5V1623Z" fill="#5b5470"/><text x="-353" y="1602" fill="#fff" font-size="13" font-weight="600">Get Delta Time</text><text x="-353" y="1616" fill="#fff" fill-opacity=".7" font-size="11">Time</text>
+<text x="-234" y="1643" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-363" y="1205" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-363 1243V1210q0-5 5-5H-212q5 0 5 5V1243Z" fill="#5b5470"/><text x="-353" y="1222" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-353" y="1236" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-353" y="1263" fill="#cfd5df">target: This</text>
+<text x="-217" y="1263" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-362" y="1318" width="163" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-362 1356V1323q0-5 5-5H-204q5 0 5 5V1356Z" fill="#1f7a8c"/><text x="-352" y="1335" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-352" y="1349" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-352" y="1376" fill="#cfd5df">name: nextPos</text>
+<text x="-352" y="1396" fill="#cfd5df">object: This</text>
+<text x="-209" y="1376" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="465" y="437" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M465 475V442q0-5 5-5H616q5 0 5 5V475Z" fill="#1f7a8c"/><text x="475" y="454" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="475" y="468" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="475" y="495" fill="#cfd5df">name: Point2</text>
+<text x="475" y="515" fill="#cfd5df">object: This</text>
+<text x="611" y="495" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-192" y="3" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-192 41V8q0-5 5-5H-41q5 0 5 5V41Z" fill="#1f7a8c"/><text x="-182" y="20" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-182" y="34" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-182" y="61" fill="#cfd5df">name: Point2</text>
+<text x="-182" y="81" fill="#cfd5df">object: This</text>
+<text x="-46" y="61" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-364" y="1463" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-364 1501V1468q0-5 5-5H-213q5 0 5 5V1501Z" fill="#1f7a8c"/><text x="-354" y="1480" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-354" y="1494" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-354" y="1521" fill="#cfd5df">name: speed</text>
+<text x="-354" y="1541" fill="#cfd5df">object: This</text>
+<text x="-218" y="1521" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="380" y="810" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M380 848V815q0-5 5-5H531q5 0 5 5V848Z" fill="#1f7a8c"/><text x="390" y="827" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="390" y="841" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="390" y="868" fill="#cfd5df">name: Point1</text>
+<text x="390" y="888" fill="#cfd5df">object: This</text>
+<text x="526" y="868" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-238" y="446" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-238 484V451q0-5 5-5H-87q5 0 5 5V484Z" fill="#1f7a8c"/><text x="-228" y="463" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-228" y="477" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-228" y="504" fill="#cfd5df">name: Point1</text>
+<text x="-228" y="524" fill="#cfd5df">object: This</text>
+<text x="-92" y="504" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="587" y="779" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M587 817V784q0-5 5-5H704q5 0 5 5V817Z" fill="#5b5470"/><text x="597" y="796" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="597" y="810" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="597" y="837" fill="#cfd5df">target</text>
+<text x="699" y="837" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="-54" y="444" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-54 482V449q0-5 5-5H63q5 0 5 5V482Z" fill="#5b5470"/><text x="-44" y="461" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-44" y="475" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-44" y="502" fill="#cfd5df">target</text>
+<text x="58" y="502" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="258" y="1054" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M258 1092V1059q0-5 5-5H376q5 0 5 5V1092Z" fill="#5b5470"/><text x="268" y="1071" fill="#fff" font-size="13" font-weight="600">Set Position</text><text x="268" y="1085" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="268" y="1112" fill="#cfd5df">assign</text>
+<text x="268" y="1132" fill="#cfd5df">target: This</text>
+<text x="268" y="1152" fill="#cfd5df">input</text>
+<rect x="38" y="-2" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M38 36V3q0-5 5-5H155q5 0 5 5V36Z" fill="#5b5470"/><text x="48" y="15" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="48" y="29" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="48" y="56" fill="#cfd5df">target</text>
+<text x="150" y="56" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="393" y="626" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M393 664V631q0-5 5-5H538q5 0 5 5V664Z" fill="#4a5a78"/><text x="403" y="643" fill="#fff" font-size="13" font-weight="600">If</text><text x="403" y="657" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="403" y="684" fill="#cfd5df">enter</text>
+<text x="403" y="704" fill="#cfd5df">condition</text>
+<text x="533" y="684" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="634" y="370" width="122" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M634 408V375q0-5 5-5H751q5 0 5 5V408Z" fill="#5b5470"/><text x="644" y="387" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="644" y="401" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="644" y="428" fill="#cfd5df">target</text>
+<text x="746" y="428" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="777" y="214" width="130" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M777 252V219q0-5 5-5H902q5 0 5 5V252Z" fill="#1f7a8c"/><text x="787" y="231" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="787" y="245" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="787" y="272" fill="#cfd5df">assign</text>
+<text x="787" y="292" fill="#cfd5df">name: nextPos</text>
+<text x="787" y="312" fill="#cfd5df">object: This</text>
+<text x="787" y="332" fill="#cfd5df">input</text>
+<rect x="151" y="315" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M151 353V320q0-5 5-5H256q5 0 5 5V353Z" fill="#704a5e"/><text x="161" y="332" fill="#fff" font-size="13" font-weight="600">Equal</text><text x="161" y="346" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="161" y="373" fill="#cfd5df">b</text>
+<text x="161" y="393" fill="#cfd5df">a</text>
+<text x="251" y="373" fill="#cfd5df" text-anchor="end">equal</text>
+<rect x="319" y="226" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M319 264V231q0-5 5-5H470q5 0 5 5V264Z" fill="#4a5a78"/><text x="329" y="243" fill="#fff" font-size="13" font-weight="600">If</text><text x="329" y="257" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="329" y="284" fill="#cfd5df">condition</text>
+<text x="465" y="284" fill="#cfd5df" text-anchor="end">if True</text>
+<text x="465" y="304" fill="#cfd5df" text-anchor="end">if False</text>
+<rect x="-388" y="245" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-388 283V250q0-5 5-5H-283q5 0 5 5V283Z" fill="#3f7d4f"/><text x="-378" y="262" fill="#fff" font-size="13" font-weight="600">Update</text><text x="-378" y="276" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<rect x="760" y="607" width="130" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M760 645V612q0-5 5-5H885q5 0 5 5V645Z" fill="#1f7a8c"/><text x="770" y="624" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="770" y="638" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="770" y="665" fill="#cfd5df">assign</text>
+<text x="770" y="685" fill="#cfd5df">name: nextPos</text>
+<text x="770" y="705" fill="#cfd5df">object: This</text>
+<text x="770" y="725" fill="#cfd5df">input</text>
+<rect x="248" y="-184" width="130" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M248 -146V-179q0-5 5-5H373q5 0 5 5V-146Z" fill="#1f7a8c"/><text x="258" y="-167" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="258" y="-153" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="258" y="-126" fill="#cfd5df">assign</text>
+<text x="258" y="-106" fill="#cfd5df">name: nextPos</text>
+<text x="258" y="-86" fill="#cfd5df">object: This</text>
+<text x="258" y="-66" fill="#cfd5df">input</text>
+<rect x="-56" y="322" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-56 360V327q0-5 5-5H95q5 0 5 5V360Z" fill="#5b5470"/><text x="-46" y="339" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-46" y="353" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-46" y="380" fill="#cfd5df">target: This</text>
+<text x="90" y="380" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="177" y="749" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M177 787V754q0-5 5-5H282q5 0 5 5V787Z" fill="#704a5e"/><text x="187" y="766" fill="#fff" font-size="13" font-weight="600">Equal</text><text x="187" y="780" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="187" y="807" fill="#cfd5df">a</text>
+<text x="187" y="827" fill="#cfd5df">b</text>
+<text x="277" y="807" fill="#cfd5df" text-anchor="end">equal</text>
+</svg>

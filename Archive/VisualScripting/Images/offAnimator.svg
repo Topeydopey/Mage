@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-404 -190 858 274" width="858" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-404" y="-190" width="858" height="274" fill="#22252b"/>
+<text x="-384" y="-156" fill="#e8eaee" font-size="22" font-weight="600">offAnimator</text>
+<path d="M-188 -66C-128 -66 -128 0 -67 0" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M228 0C259 0 259 -8 291 -8" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M228 20C259 20 259 12 291 12" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-364" y="-120" width="176" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-364 -82V-115q0-5 5-5H-193q5 0 5 5V-82Z" fill="#3f7d4f"/><text x="-354" y="-103" fill="#fff" font-size="13" font-weight="600">On Mouse Input</text><text x="-354" y="-89" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-354" y="-62" fill="#cfd5df">button: Right</text>
+<text x="-354" y="-42" fill="#cfd5df">action: Down</text>
+<text x="-198" y="-62" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="-67" y="-54" width="295" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-67 -16V-49q0-5 5-5H223q5 0 5 5V-16Z" fill="#5b5470"/><text x="-57" y="-37" fill="#fff" font-size="13" font-weight="600">Find Object Of Type</text><text x="-57" y="-23" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="-57" y="4" fill="#cfd5df">enter</text>
+<text x="-57" y="24" fill="#cfd5df">type: UnityEngine.SpriteRenderer</text>
+<text x="218" y="4" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="218" y="24" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="291" y="-62" width="123" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M291 -24V-57q0-5 5-5H409q5 0 5 5V-24Z" fill="#5b5470"/><text x="301" y="-45" fill="#fff" font-size="13" font-weight="600">Set Enabled</text><text x="301" y="-31" fill="#fff" fill-opacity=".7" font-size="11">Behaviour</text>
+<text x="301" y="-4" fill="#cfd5df">assign</text>
+<text x="301" y="16" fill="#cfd5df">target</text>
+<text x="301" y="36" fill="#cfd5df">input: False</text>
+</svg>

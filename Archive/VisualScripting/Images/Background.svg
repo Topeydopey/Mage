@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-236 -261 803 546" width="803" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-236" y="-261" width="803" height="546" fill="#22252b"/>
+<text x="-216" y="-227" fill="#e8eaee" font-size="22" font-weight="600">Background</text>
+<path d="M-36 -137C161 -137 161 -111 358 -111" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-57 70C-6 70 -6 42 45 42" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M1 213C31 213 15 62 45 62" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M155 42C185 42 167 37 197 37" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M178 171C208 171 167 57 197 57" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M307 37C337 37 328 -71 358 -71" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-196" y="16" width="139" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-196 54V21q0-5 5-5H-62q5 0 5 5V54Z" fill="#5b5470"/><text x="-186" y="33" fill="#fff" font-size="13" font-weight="600">Get Delta Time</text><text x="-186" y="47" fill="#fff" fill-opacity=".7" font-size="11">Time</text>
+<text x="-67" y="74" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="45" y="-12" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M45 26V-7q0-5 5-5H150q5 0 5 5V26Z" fill="#704a5e"/><text x="55" y="5" fill="#fff" font-size="13" font-weight="600">Multiply</text><text x="55" y="19" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="55" y="46" fill="#cfd5df">a</text>
+<text x="55" y="66" fill="#cfd5df">b</text>
+<text x="145" y="46" fill="#cfd5df" text-anchor="end">product</text>
+<rect x="-188" y="159" width="189" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-188 197V164q0-5 5-5H-4q5 0 5 5V197Z" fill="#1f7a8c"/><text x="-178" y="176" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-178" y="190" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="-178" y="217" fill="#cfd5df">name: scrollSpeed</text>
+<text x="-178" y="237" fill="#cfd5df">object: This</text>
+<text x="-9" y="217" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="197" y="-17" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M197 21V-12q0-5 5-5H302q5 0 5 5V21Z" fill="#704a5e"/><text x="207" y="0" fill="#fff" font-size="13" font-weight="600">Multiply</text><text x="207" y="14" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="207" y="41" fill="#cfd5df">a</text>
+<text x="207" y="61" fill="#cfd5df">b</text>
+<text x="297" y="41" fill="#cfd5df" text-anchor="end">product</text>
+<rect x="68" y="117" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M68 155V122q0-5 5-5H173q5 0 5 5V155Z" fill="#6b5a3a"/><text x="78" y="134" fill="#fff" font-size="13" font-weight="600">10</text><text x="78" y="148" fill="#fff" fill-opacity=".7" font-size="11">Single</text>
+<text x="168" y="175" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="358" y="-165" width="169" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M358 -127V-160q0-5 5-5H522q5 0 5 5V-127Z" fill="#5b5470"/><text x="368" y="-148" fill="#fff" font-size="13" font-weight="600">Set</text><text x="368" y="-134" fill="#fff" fill-opacity=".7" font-size="11">Vector2</text>
+<text x="368" y="-107" fill="#cfd5df">enter</text>
+<text x="368" y="-87" fill="#cfd5df">target: (0.0328, 0)</text>
+<text x="368" y="-67" fill="#cfd5df">new X</text>
+<text x="368" y="-47" fill="#cfd5df">new Y: 0</text>
+<rect x="-146" y="-191" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-146 -153V-186q0-5 5-5H-41q5 0 5 5V-153Z" fill="#3f7d4f"/><text x="-136" y="-174" fill="#fff" font-size="13" font-weight="600">Update</text><text x="-136" y="-160" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-46" y="-133" fill="#cfd5df" text-anchor="end">trigger</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-457 -456 1339 399" width="1339" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-457" y="-456" width="1339" height="399" fill="#22252b"/>
+<text x="-437" y="-422" fill="#e8eaee" font-size="22" font-weight="600">invisibleDisabler</text>
+<path d="M-221 -150C-39 -150 -39 -250 142 -250" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M318 -250C380 -250 380 -267 442 -267" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M677 -267C707 -267 695 -149 725 -149" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M168 -332C198 -332 112 -230 142 -230" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M168 -332C446 -332 446 -129 725 -129" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-206 -309C-176 -309 -192 -332 -162 -332" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-162" y="-386" width="330" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-162 -348V-381q0-5 5-5H163q5 0 5 5V-348Z" fill="#5b5470"/><text x="-152" y="-369" fill="#fff" font-size="13" font-weight="600">Get Component</text><text x="-152" y="-355" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="-152" y="-328" fill="#cfd5df">target</text>
+<text x="-152" y="-308" fill="#cfd5df">type: Unity.VisualScripting.ScriptMachine</text>
+<text x="158" y="-328" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="142" y="-304" width="176" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M142 -266V-299q0-5 5-5H313q5 0 5 5V-266Z" fill="#5b5470"/><text x="152" y="-287" fill="#fff" font-size="13" font-weight="600">Set Enabled</text><text x="152" y="-273" fill="#fff" fill-opacity=".7" font-size="11">Behaviour</text>
+<text x="152" y="-246" fill="#cfd5df">assign</text>
+<text x="152" y="-226" fill="#cfd5df">target</text>
+<text x="152" y="-206" fill="#cfd5df">input: False</text>
+<text x="308" y="-246" fill="#cfd5df" text-anchor="end">assigned</text>
+<rect x="-417" y="-204" width="196" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-417 -166V-199q0-5 5-5H-226q5 0 5 5V-166Z" fill="#3f7d4f"/><text x="-407" y="-187" fill="#fff" font-size="13" font-weight="600">On Collision Enter2 D</text><text x="-407" y="-173" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-407" y="-146" fill="#cfd5df">target: This</text>
+<text x="-231" y="-146" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="442" y="-321" width="235" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M442 -283V-316q0-5 5-5H672q5 0 5 5V-283Z" fill="#4a5a78"/><text x="452" y="-304" fill="#fff" font-size="13" font-weight="600">Timer</text><text x="452" y="-290" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="452" y="-263" fill="#cfd5df">start</text>
+<text x="452" y="-243" fill="#cfd5df">duration: 3</text>
+<text x="452" y="-223" fill="#cfd5df">unscaled Time: False</text>
+<text x="667" y="-263" fill="#cfd5df" text-anchor="end">completed</text>
+<rect x="725" y="-203" width="117" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M725 -165V-198q0-5 5-5H837q5 0 5 5V-165Z" fill="#5b5470"/><text x="735" y="-186" fill="#fff" font-size="13" font-weight="600">Set Enabled</text><text x="735" y="-172" fill="#fff" fill-opacity=".7" font-size="11">Behaviour</text>
+<text x="735" y="-145" fill="#cfd5df">assign</text>
+<text x="735" y="-125" fill="#cfd5df">target</text>
+<text x="735" y="-105" fill="#cfd5df">input: True</text>
+<rect x="-389" y="-363" width="183" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-389 -325V-358q0-5 5-5H-211q5 0 5 5V-325Z" fill="#1f7a8c"/><text x="-379" y="-346" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="-379" y="-332" fill="#fff" fill-opacity=".7" font-size="11">Scene variable</text>
+<text x="-379" y="-305" fill="#cfd5df">name: DragSquare</text>
+<text x="-216" y="-305" fill="#cfd5df" text-anchor="end">value</text>
+</svg>

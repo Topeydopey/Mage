@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-345 -235 1080 345" width="1080" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-345" y="-235" width="1080" height="345" fill="#22252b"/>
+<text x="-325" y="-201" fill="#e8eaee" font-size="22" font-weight="600">finishPoint 2</text>
+<path d="M406 -44C466 -44 466 -50 526 -50" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-109 -111C74 -111 74 -44 256 -44" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M153 38C205 38 205 -24 256 -24" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-109 -91C-56 -91 -56 38 -3 38" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-3" y="-16" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-3 22V-11q0-5 5-5H148q5 0 5 5V22Z" fill="#5b5470"/><text x="7" y="1" fill="#fff" font-size="13" font-weight="600">Compare Tag</text><text x="7" y="15" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="7" y="42" fill="#cfd5df">target</text>
+<text x="7" y="62" fill="#cfd5df">tag: Player</text>
+<text x="143" y="42" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="256" y="-98" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M256 -60V-93q0-5 5-5H401q5 0 5 5V-60Z" fill="#4a5a78"/><text x="266" y="-81" fill="#fff" font-size="13" font-weight="600">If</text><text x="266" y="-67" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="266" y="-40" fill="#cfd5df">enter</text>
+<text x="266" y="-20" fill="#cfd5df">condition</text>
+<text x="396" y="-40" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="526" y="-104" width="169" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M526 -66V-99q0-5 5-5H690q5 0 5 5V-66Z" fill="#5b5470"/><text x="536" y="-87" fill="#fff" font-size="13" font-weight="600">Load Scene</text><text x="536" y="-73" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="536" y="-46" fill="#cfd5df">enter</text>
+<text x="536" y="-26" fill="#cfd5df">scene Name: Level 3</text>
+<rect x="-305" y="-165" width="196" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-305 -127V-160q0-5 5-5H-114q5 0 5 5V-127Z" fill="#3f7d4f"/><text x="-295" y="-148" fill="#fff" font-size="13" font-weight="600">On Collision Enter2 D</text><text x="-295" y="-134" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-295" y="-107" fill="#cfd5df">target: This</text>
+<text x="-119" y="-107" fill="#cfd5df" text-anchor="end">trigger</text>
+<text x="-119" y="-87" fill="#cfd5df" text-anchor="end">collider</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-295 -318 1340 1134" width="1340" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-295" y="-318" width="1340" height="1134" fill="#22252b"/>
+<text x="-275" y="-284" fill="#e8eaee" font-size="22" font-weight="600">Spike Death</text>
+<rect x="553" y="421" width="448" height="355" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="559" y="413" fill="#b9c2d0" font-size="16">Set Position (OLD)</text>
+<rect x="-255" y="109" width="1260" height="303" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-249" y="101" fill="#b9c2d0" font-size="16">Spike hit reload Scene</text>
+<rect x="-246" y="-222" width="513" height="322" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-240" y="-230" fill="#b9c2d0" font-size="16">Get player starting position for reset (OLD)</text>
+<path d="M630 252C742 252 742 253 853 253" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M458 252C488 252 445 252 475 252" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M222 254C265 254 265 252 308 252" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-98 -115C-28 -115 -28 -100 42 -100" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-40 219C6 219 6 254 53 254" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M-40 239C6 239 6 274 53 274" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M796 331C826 331 823 273 853 273" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M777 698C828 698 625 528 676 528" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M222 274C265 274 265 272 308 272" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M19 55C49 55 12 -40 42 -40" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M630 272C660 272 649 331 679 331" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-208" y="-169" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-208 -131V-164q0-5 5-5H-103q5 0 5 5V-131Z" fill="#3f7d4f"/><text x="-198" y="-152" fill="#fff" font-size="13" font-weight="600">Start</text><text x="-198" y="-138" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-108" y="-111" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="42" y="-154" width="136" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M42 -116V-149q0-5 5-5H173q5 0 5 5V-116Z" fill="#1f7a8c"/><text x="52" y="-137" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="52" y="-123" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="52" y="-96" fill="#cfd5df">assign</text>
+<text x="52" y="-76" fill="#cfd5df">name: startPos</text>
+<text x="52" y="-56" fill="#cfd5df">object: This</text>
+<text x="52" y="-36" fill="#cfd5df">input</text>
+<rect x="-137" y="1" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-137 39V6q0-5 5-5H14q5 0 5 5V39Z" fill="#5b5470"/><text x="-127" y="18" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-127" y="32" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-127" y="59" fill="#cfd5df">target: This</text>
+<text x="9" y="59" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="53" y="200" width="169" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M53 238V205q0-5 5-5H217q5 0 5 5V238Z" fill="#5b5470"/><text x="63" y="217" fill="#fff" font-size="13" font-weight="600">Compare Tag</text><text x="63" y="231" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="63" y="258" fill="#cfd5df">enter</text>
+<text x="63" y="278" fill="#cfd5df">target</text>
+<text x="63" y="298" fill="#cfd5df">tag: Obstacle</text>
+<text x="212" y="258" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="212" y="278" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="-220" y="165" width="180" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-220 203V170q0-5 5-5H-45q5 0 5 5V203Z" fill="#3f7d4f"/><text x="-210" y="182" fill="#fff" font-size="13" font-weight="600">On Trigger Enter2 D</text><text x="-210" y="196" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-210" y="223" fill="#cfd5df">target: This</text>
+<text x="-50" y="223" fill="#cfd5df" text-anchor="end">trigger</text>
+<text x="-50" y="243" fill="#cfd5df" text-anchor="end">collider</text>
+<rect x="475" y="198" width="155" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M475 236V203q0-5 5-5H625q5 0 5 5V236Z" fill="#5b5470"/><text x="485" y="215" fill="#fff" font-size="13" font-weight="600">Get Active Scene</text><text x="485" y="229" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="485" y="256" fill="#cfd5df">enter</text>
+<text x="620" y="256" fill="#cfd5df" text-anchor="end">exit</text>
+<text x="620" y="276" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="308" y="198" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M308 236V203q0-5 5-5H453q5 0 5 5V236Z" fill="#4a5a78"/><text x="318" y="215" fill="#fff" font-size="13" font-weight="600">If</text><text x="318" y="229" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="318" y="256" fill="#cfd5df">enter</text>
+<text x="318" y="276" fill="#cfd5df">condition</text>
+<text x="448" y="256" fill="#cfd5df" text-anchor="end">if True</text>
+<rect x="853" y="199" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M853 237V204q0-5 5-5H958q5 0 5 5V237Z" fill="#5b5470"/><text x="863" y="216" fill="#fff" font-size="13" font-weight="600">Load Scene</text><text x="863" y="230" fill="#fff" fill-opacity=".7" font-size="11">Scene Manager</text>
+<text x="863" y="257" fill="#cfd5df">enter</text>
+<text x="863" y="277" fill="#cfd5df">scene Name</text>
+<rect x="608" y="644" width="169" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M608 682V649q0-5 5-5H772q5 0 5 5V682Z" fill="#1f7a8c"/><text x="618" y="661" fill="#fff" font-size="13" font-weight="600">Get Variable</text><text x="618" y="675" fill="#fff" fill-opacity=".7" font-size="11">Object variable</text>
+<text x="618" y="702" fill="#cfd5df">name: startPos</text>
+<text x="618" y="722" fill="#cfd5df">object: This</text>
+<text x="767" y="702" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="679" y="277" width="117" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M679 315V282q0-5 5-5H791q5 0 5 5V315Z" fill="#5b5470"/><text x="689" y="294" fill="#fff" font-size="13" font-weight="600">Get Name</text><text x="689" y="308" fill="#fff" fill-opacity=".7" font-size="11">Scene</text>
+<text x="689" y="335" fill="#cfd5df">target</text>
+<text x="786" y="335" fill="#cfd5df" text-anchor="end">value</text>
+<rect x="676" y="454" width="123" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M676 492V459q0-5 5-5H794q5 0 5 5V492Z" fill="#5b5470"/><text x="686" y="471" fill="#fff" font-size="13" font-weight="600">Set Position</text><text x="686" y="485" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="686" y="512" fill="#cfd5df">target: This</text>
+<text x="686" y="532" fill="#cfd5df">input</text>
+</svg>

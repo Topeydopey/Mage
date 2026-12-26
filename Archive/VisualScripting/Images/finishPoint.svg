@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-376 -310 1010 478" width="1010" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-376" y="-310" width="1010" height="478" fill="#22252b"/>
+<text x="-356" y="-276" fill="#e8eaee" font-size="22" font-weight="600">finishPoint</text>
+<rect x="-336" y="-214" width="930" height="342" rx="6" fill="#ffffff" fill-opacity=".04" stroke="#7d8798" stroke-opacity=".6"/><text x="-330" y="-222" fill="#b9c2d0" font-size="16">Has player touched finish point?</text>
+<path d="M-109 -111C60 -111 60 -106 228 -106" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M378 -106C408 -106 376 -115 406 -115" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M153 38C191 38 191 -86 228 -86" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-109 -91C-56 -91 -56 38 -3 38" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M397 31C427 31 376 -75 406 -75" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-3" y="-16" width="156" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-3 22V-11q0-5 5-5H148q5 0 5 5V22Z" fill="#5b5470"/><text x="7" y="1" fill="#fff" font-size="13" font-weight="600">Compare Tag</text><text x="7" y="15" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="7" y="42" fill="#cfd5df">target</text>
+<text x="7" y="62" fill="#cfd5df">tag: Player</text>
+<text x="143" y="42" fill="#cfd5df" text-anchor="end">result</text>
+<rect x="406" y="-169" width="169" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M406 -131V-164q0-5 5-5H570q5 0 5 5V-131Z" fill="#1f7a8c"/><text x="416" y="-152" fill="#fff" font-size="13" font-weight="600">Set Variable</text><text x="416" y="-138" fill="#fff" fill-opacity=".7" font-size="11">Application variable</text>
+<text x="416" y="-111" fill="#cfd5df">assign</text>
+<text x="416" y="-91" fill="#cfd5df">name: reachedFinish</text>
+<text x="416" y="-71" fill="#cfd5df">input</text>
+<rect x="287" y="-23" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M287 15V-18q0-5 5-5H392q5 0 5 5V15Z" fill="#6b5a3a"/><text x="297" y="-6" fill="#fff" font-size="13" font-weight="600">True</text><text x="297" y="8" fill="#fff" fill-opacity=".7" font-size="11">Boolean</text>
+<text x="387" y="35" fill="#cfd5df" text-anchor="end">output</text>
+<rect x="-305" y="-165" width="196" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M-305 -127V-160q0-5 5-5H-114q5 0 5 5V-127Z" fill="#3f7d4f"/><text x="-295" y="-148" fill="#fff" font-size="13" font-weight="600">On Collision Enter2 D</text><text x="-295" y="-134" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-295" y="-107" fill="#cfd5df">target: This</text>
+<text x="-119" y="-107" fill="#cfd5df" text-anchor="end">trigger</text>
+<text x="-119" y="-87" fill="#cfd5df" text-anchor="end">collider</text>
+<rect x="228" y="-160" width="150" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M228 -122V-155q0-5 5-5H373q5 0 5 5V-122Z" fill="#4a5a78"/><text x="238" y="-143" fill="#fff" font-size="13" font-weight="600">If</text><text x="238" y="-129" fill="#fff" fill-opacity=".7" font-size="11">Control</text>
+<text x="238" y="-102" fill="#cfd5df">enter</text>
+<text x="238" y="-82" fill="#cfd5df">condition</text>
+<text x="368" y="-102" fill="#cfd5df" text-anchor="end">if True</text>
+</svg>

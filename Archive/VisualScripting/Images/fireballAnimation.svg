@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -208 531 342" width="531" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-25" y="-208" width="531" height="342" fill="#22252b"/>
+<text x="-5" y="-174" fill="#e8eaee" font-size="22" font-weight="600">fireballAnimation</text>
+<path d="M184 -64C250 -64 250 42 316 42" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<rect x="15" y="-118" width="169" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M15 -80V-113q0-5 5-5H179q5 0 5 5V-80Z" fill="#3f7d4f"/><text x="25" y="-101" fill="#fff" font-size="13" font-weight="600">On Keyboard Input</text><text x="25" y="-87" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="25" y="-60" fill="#cfd5df">key: Space</text>
+<text x="25" y="-40" fill="#cfd5df">action: Down</text>
+<text x="174" y="-60" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="278" y="-138" width="123" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M278 -100V-133q0-5 5-5H396q5 0 5 5V-100Z" fill="#5b5470"/><text x="288" y="-121" fill="#fff" font-size="13" font-weight="600">Set Trigger</text><text x="288" y="-107" fill="#fff" fill-opacity=".7" font-size="11">Animator</text>
+<text x="288" y="-80" fill="#cfd5df">target: This</text>
+<text x="288" y="-60" fill="#cfd5df">name: Fire</text>
+<rect x="316" y="-12" width="150" height="106" rx="5" fill="#343841" stroke="#11131a"/><path d="M316 26V-7q0-5 5-5H461q5 0 5 5V26Z" fill="#5b5470"/><text x="326" y="5" fill="#fff" font-size="13" font-weight="600">Play</text><text x="326" y="19" fill="#fff" fill-opacity=".7" font-size="11">Animator</text>
+<text x="326" y="46" fill="#cfd5df">enter</text>
+<text x="326" y="66" fill="#cfd5df">target: This</text>
+<text x="326" y="86" fill="#cfd5df">state Name: Fire</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-350 -359 754 363" width="754" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect x="-350" y="-359" width="754" height="363" fill="#22252b"/>
+<text x="-330" y="-325" fill="#e8eaee" font-size="22" font-weight="600">target</text>
+<path d="M-130 -235C-89 -235 -89 -222 -48 -222" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M124 -222C189 -222 189 -196 254 -196" fill="none" stroke="#f2f4f7" stroke-width="2.4" stroke-opacity="0.9"/>
+<path d="M178 -48C216 -48 216 -176 254 -176" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<path d="M-114 -90C-81 -90 -81 -182 -48 -182" fill="none" stroke="#5fc3d6" stroke-width="1.5" stroke-opacity="0.75"/>
+<rect x="-310" y="-289" width="180" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-310 -251V-284q0-5 5-5H-135q5 0 5 5V-251Z" fill="#3f7d4f"/><text x="-300" y="-272" fill="#fff" font-size="13" font-weight="600">On Trigger Enter2 D</text><text x="-300" y="-258" fill="#fff" fill-opacity=".7" font-size="11">Event</text>
+<text x="-300" y="-231" fill="#cfd5df">target: This</text>
+<text x="-140" y="-231" fill="#cfd5df" text-anchor="end">trigger</text>
+<rect x="68" y="-102" width="110" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M68 -64V-97q0-5 5-5H173q5 0 5 5V-64Z" fill="#704a5e"/><text x="78" y="-85" fill="#fff" font-size="13" font-weight="600">This</text><text x="78" y="-71" fill="#fff" fill-opacity=".7" font-size="11"></text>
+<text x="168" y="-44" fill="#cfd5df" text-anchor="end">self</text>
+<rect x="254" y="-250" width="110" height="86" rx="5" fill="#343841" stroke="#11131a"/><path d="M254 -212V-245q0-5 5-5H359q5 0 5 5V-212Z" fill="#5b5470"/><text x="264" y="-233" fill="#fff" font-size="13" font-weight="600">Destroy</text><text x="264" y="-219" fill="#fff" fill-opacity=".7" font-size="11">Component</text>
+<text x="264" y="-192" fill="#cfd5df">enter</text>
+<text x="264" y="-172" fill="#cfd5df">obj</text>
+<rect x="-48" y="-276" width="172" height="126" rx="5" fill="#343841" stroke="#11131a"/><path d="M-48 -238V-271q0-5 5-5H119q5 0 5 5V-238Z" fill="#5b5470"/><text x="-38" y="-259" fill="#fff" font-size="13" font-weight="600">Play Clip At Point</text><text x="-38" y="-245" fill="#fff" fill-opacity=".7" font-size="11">Audio Source</text>
+<text x="-38" y="-218" fill="#cfd5df">enter</text>
+<text x="-38" y="-198" fill="#cfd5df">clip: (asset)</text>
+<text x="-38" y="-178" fill="#cfd5df">position</text>
+<text x="-38" y="-158" fill="#cfd5df">volume: 1</text>
+<text x="114" y="-218" fill="#cfd5df" text-anchor="end">exit</text>
+<rect x="-270" y="-144" width="156" height="66" rx="5" fill="#343841" stroke="#11131a"/><path d="M-270 -106V-139q0-5 5-5H-119q5 0 5 5V-106Z" fill="#5b5470"/><text x="-260" y="-127" fill="#fff" font-size="13" font-weight="600">Get Position</text><text x="-260" y="-113" fill="#fff" fill-opacity=".7" font-size="11">Transform</text>
+<text x="-260" y="-86" fill="#cfd5df">target: This</text>
+<text x="-124" y="-86" fill="#cfd5df" text-anchor="end">value</text>
+</svg>
